@@ -1,0 +1,24 @@
+1. Terminal:
+Im DevContainer starten. -> DockerImage in Docker installieren.
+
+2. Terminal: 
+2a.
+python3 -m venv ~/.venv
+source ~/.venv/bin/activate
+pip install -r requirements-dev.txt
+
+2b.
+cd frontend
+npm install
+cd ..
+
+3. Terminal - Backend:
+source ~/.venv/bin/activate
+python -m quart run --port=50505 --host=0.0.0.0 --reload
+
+4. Terminal - Frontend:
+cd frontend
+npm run dev
+
+5. Aktion: 
+http://localhost:50505 aufrufen.
